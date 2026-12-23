@@ -148,7 +148,7 @@ function buildApp() {
 
           <div class="hero-visual">
             <div class="hero-photo-wrap">
-              <img class="hero-photo" src="/photos/hero.jpg" alt="Illustrative photo of a warm cafe interior" fetchpriority="high" />
+              <img class="hero-photo" src="./photos/hero.jpg" alt="Illustrative photo of a warm cafe interior" fetchpriority="high" />
               <span class="photo-note">Illustrative photo</span>
               <div class="hero-stamp" aria-hidden="true">
                 <svg viewBox="0 0 120 120">
@@ -162,7 +162,7 @@ function buildApp() {
               </div>
             </div>
             <article class="hero-pick">
-              <img src="/photos/ritoon.jpg" alt="Photo of Ritoon Cafe" />
+              <img src="./photos/ritoon.jpg" alt="Photo of Ritoon Cafe" />
               <div class="hero-pick-text">
                 <span class="mini-label">Editor's pick</span>
                 <strong>Ritoon Cafe</strong>

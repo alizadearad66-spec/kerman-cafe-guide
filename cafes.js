@@ -26,37 +26,37 @@ export const neighborhoods = [
     key: "hamzeh",
     name: "Hamzeh & Vila",
     blurb: "The city's evening heart — coffee, dessert and late tables.",
-    image: "/photos/shoope.jpg",
+    image: "./photos/shoope.jpg",
   },
   {
     key: "jomhuri",
     name: "Jomhuri",
     blurb: "Long boulevard energy, from early breakfast to midnight cups.",
-    image: "/photos/marva.jpg",
+    image: "./photos/marva.jpg",
   },
   {
     key: "oldcity",
     name: "Old City & Bazaar",
     blurb: "Coffee between brick arches, domes and the Arg quarter.",
-    image: "/photos/qoqnoos.jpg",
+    image: "./photos/qoqnoos.jpg",
   },
   {
     key: "kowsar",
     name: "Kowsar & Nasr",
     blurb: "Garden rooms and neighbourhood cafes in the north-east.",
-    image: "/photos/hayat.jpg",
+    image: "./photos/hayat.jpg",
   },
   {
     key: "hezar",
     name: "Hezar-o Yek Shab",
     blurb: "Kerman's classic cafe strip, made for long mornings.",
-    image: "/photos/raaz.jpg",
+    image: "./photos/raaz.jpg",
   },
   {
     key: "khajou-meysam",
     name: "Khajou & Meysam",
     blurb: "Park-side specialty coffee and an easy-going corner cafe.",
-    image: "/photos/sefareshi.jpg",
+    image: "./photos/sefareshi.jpg",
   },
 ];
 
@@ -78,7 +78,7 @@ export const cafes = [
     hoursFull: "Daily 08:00–23:30. Friday closes 14:00–17:00.",
     description:
       "A Kerman institution on Bohoniyar, pouring coffee since 2009. Come for generous brunch plates, homemade cake and an easy, sit-down room.",
-    image: "/photos/ritoon.jpg",
+    image: "./photos/ritoon.jpg",
     realPhoto: true,
     tags: ["Brunch", "Dessert", "Since 2009"],
     placeId: "ChIJJ6Gka44YAj8RGnlIboUGXKE",
@@ -101,7 +101,7 @@ export const cafes = [
     hoursFull: "Mon–Sat 09:00–13:00 and 16:30–22:00. Sunday opens 16:30.",
     description:
       "A small specialty coffee bar with a minimal room and careful filter brews. A calm choice for a morning cup or an afternoon reset.",
-    image: "/photos/lab.jpg",
+    image: "./photos/lab.jpg",
     realPhoto: true,
     tags: ["Specialty", "Filter coffee", "Quiet"],
     placeId: "ChIJO-coBL4YAj8RtSZQSss4BtQ",
@@ -123,7 +123,7 @@ export const cafes = [
     hoursFull: "Daily 08:00–23:30.",
     description:
       "An all-day cafe with hearty breakfasts, light meals and a warm, low-lit room. The kind of place that lets a long conversation run.",
-    image: "/photos/raaz.jpg",
+    image: "./photos/raaz.jpg",
     realPhoto: true,
     tags: ["Breakfast", "All-day", "Low-lit"],
     placeId: "ChIJjdRKOhcZAj8R9y8EkLVSaZk",
@@ -145,7 +145,7 @@ export const cafes = [
     hoursFull: "Daily 18:00–24:00. Evening only.",
     description:
       "An evening-only Hamzeh favourite with a design-forward room, thick shakes and its much-loved chips and cheese. Best after sunset.",
-    image: "/photos/shoope.jpg",
+    image: "./photos/shoope.jpg",
     realPhoto: true,
     tags: ["Evening", "Shakes", "Dessert"],
     placeId: "ChIJ1ZPdLpQYAj8Rt8MUXR-Bqk4",
@@ -168,7 +168,7 @@ export const cafes = [
     hoursFull: "Daily 17:00–23:30. Evening only.",
     description:
       "A garden-style roastery cafe with an open courtyard and a slower pace. Settle in for the evening, a fresh brew and something sweet.",
-    image: "/photos/hayat.jpg",
+    image: "./photos/hayat.jpg",
     realPhoto: true,
     tags: ["Garden", "Roastery", "Evening"],
     placeId: "ChIJldzCqNYZAj8RUaZrNMpX5eI",
@@ -190,7 +190,7 @@ export const cafes = [
     hoursFull: "Daily 08:00–23:00.",
     description:
       "A quiet, book-friendly cafe with its own library. The top-rated address in this guide, open from breakfast until late evening.",
-    image: "/photos/mira.jpg",
+    image: "./photos/mira.jpg",
     realPhoto: true,
     tags: ["Book cafe", "Quiet", "Top rated"],
     placeId: "ChIJV7BlJAAZAj8RLo9fVwypeRw",
@@ -213,7 +213,7 @@ export const cafes = [
     hoursFull: "Daily 10:00–23:30.",
     description:
       "A small, easy-going Hamzeh cafe for coffee, dessert and a slow evening. A useful stop when the bigger rooms on the boulevard are full.",
-    image: "/photos/jazz.jpg",
+    image: "./photos/jazz.jpg",
     realPhoto: true,
     tags: ["Evening", "Dessert", "Casual"],
     placeId: "ChIJoX8wIEwZAj8R1Seu49Wye_I",
@@ -235,7 +235,7 @@ export const cafes = [
     hoursFull: "Daily 09:00–23:30.",
     description:
       "A handy Jomhuri coffee stop with a straightforward menu and long hours. Good for a quick espresso, a catch-up or a solo pause.",
-    image: "/photos/marva.jpg",
+    image: "./photos/marva.jpg",
     realPhoto: true,
     tags: ["Neighbourhood", "All-day", "Coffee"],
     placeId: "ChIJP-ISBvMYAj8RqSAu8rXrAgU",
@@ -257,7 +257,7 @@ export const cafes = [
     hoursFull: "Daily 08:00–14:00 and 17:30–23:00.",
     description:
       "One of Kerman's most popular brunch rooms, with pancakes, generous plates and proper coffee. It fills up at weekends, so go early.",
-    image: "/photos/moun.jpg",
+    image: "./photos/moun.jpg",
     realPhoto: true,
     tags: ["Brunch", "Pancakes", "Popular"],
     placeId: "ChIJZ6gA7qYYAj8RiyShAoUCM8s",
@@ -279,7 +279,7 @@ export const cafes = [
     hoursFull: "Daily 08:00–23:00.",
     description:
       "A local coffee bar on Zarisaf with a focused menu and a friendly, everyday feel. Drop in for a well-made cup and a chat.",
-    image: "/photos/kermoon.jpg",
+    image: "./photos/kermoon.jpg",
     realPhoto: true,
     tags: ["Coffee bar", "Local", "All-day"],
     placeId: "ChIJc7XMziIYAj8R537AUX2QLyY",
@@ -301,7 +301,7 @@ export const cafes = [
     hoursFull: "Daily 16:30–24:00. Evening only.",
     description:
       "An evening coffee and dessert spot on the southern stretch of Jomhuri. It opens in the late afternoon and stays on until midnight.",
-    image: "/photos/cup-complex.jpg",
+    image: "./photos/cup-complex.jpg",
     realPhoto: true,
     tags: ["Evening", "Dessert", "Late"],
     placeId: "ChIJiWSB2qAfAj8RYGd9hTLkTOs",
@@ -323,7 +323,7 @@ export const cafes = [
     hoursFull: "Daily 07:00–23:30.",
     description:
       "A modern coffee shop that opens at seven in the morning and runs late. A rare Hamzeh option for an early espresso or breakfast cup.",
-    image: "/photos/venoon.jpg",
+    image: "./photos/venoon.jpg",
     realPhoto: true,
     tags: ["Early opening", "Specialty", "Modern"],
     placeId: "ChIJD5zZMAAZAj8RJr1jYe8iJvI",
@@ -345,7 +345,7 @@ export const cafes = [
     hoursFull: "Sat–Thu 07:00–13:00. Friday 08:00–13:00.",
     description:
       "A dedicated breakfast cafe that closes at lunchtime. Come early for omelettes, warm morning plates and a proper first coffee.",
-    image: "/photos/omlet.jpg",
+    image: "./photos/omlet.jpg",
     realPhoto: true,
     tags: ["Breakfast", "Morning only", "Omelettes"],
     placeId: "ChIJqbBK0_QYAj8RT-pT2XdKfC4",
@@ -367,7 +367,7 @@ export const cafes = [
     hoursFull: "Daily 10:00–24:00.",
     description:
       "A relaxed Nasr-side cafe with comfortable seating and a menu of coffee, dessert and light bites. Open late for easy group hangouts.",
-    image: "/photos/hoger.jpg",
+    image: "./photos/hoger.jpg",
     realPhoto: true,
     tags: ["Late", "Groups", "Comfortable"],
     placeId: "ChIJZY7dnaEYAj8RP-AclcPN-2c",
@@ -389,7 +389,7 @@ export const cafes = [
     hoursFull: "Daily 08:00–24:00.",
     description:
       "A roomy Hamzeh cafe with one of the highest ratings in this guide. Long hours make it a reliable morning-to-midnight choice.",
-    image: "/photos/kove.jpg",
+    image: "./photos/kove.jpg",
     realPhoto: true,
     tags: ["All-day", "Late", "Highly rated"],
     placeId: "ChIJ4QQX35IZAj8RWr27unJNypw",
@@ -411,7 +411,7 @@ export const cafes = [
     hoursFull: "Daily 08:15–23:30.",
     description:
       "A cafe-bakery on Jomhuri where coffee comes with a serious cake counter. A strong pick for breakfast, brunch or an afternoon slice.",
-    image: "/photos/darsin.jpg",
+    image: "./photos/darsin.jpg",
     realPhoto: true,
     tags: ["Bakery", "Cake", "Brunch"],
     placeId: "ChIJS4pdlvMfAj8Rh8DzZun0Yg8",
@@ -433,7 +433,7 @@ export const cafes = [
     hoursFull: "Daily 08:15–23:30.",
     description:
       "Darsin's old-town branch inside Madar Passage. A useful stop for a pastry and an iced coffee while you walk the bazaar quarter.",
-    image: "/photos/darsin-bazaar.jpg",
+    image: "./photos/darsin-bazaar.jpg",
     realPhoto: true,
     tags: ["Bakery", "Bazaar", "Old town"],
     placeId: "ChIJ2dcn5soZAj8RlkJsmh68as4",
@@ -455,7 +455,7 @@ export const cafes = [
     hoursFull: "Daily 08:00–24:00.",
     description:
       "A roastery-minded coffee shop on the southern Jomhuri service road. Expect espresso, cold brew and beans to take home.",
-    image: "/photos/gransa.jpg",
+    image: "./photos/gransa.jpg",
     realPhoto: true,
     tags: ["Roastery", "Beans", "Late"],
     placeId: "ChIJwwTXoRMfAj8RXa5sLlXG-dw",
@@ -477,7 +477,7 @@ export const cafes = [
     hoursFull: "Daily 08:00–24:00 (per local guide; call to confirm).",
     description:
       "A neighbourhood coffee shop right at Kowsar Square. A simple, handy stop for a quick coffee before heading into the northern districts.",
-    image: "/photos/pino.jpg",
+    image: "./photos/pino.jpg",
     realPhoto: true,
     tags: ["Neighbourhood", "Quick stop", "All-day"],
     placeId: "ChIJJWv17WcZAj8RNCLXmZCFhhs",
@@ -499,7 +499,7 @@ export const cafes = [
     hoursFull: "Hours are not verified — call before you go.",
     description:
       "A cafe inside the historic Negharkhaneh mansion near Arg Square. Coffee and breakfast come with a proper dose of Kerman history.",
-    image: "/photos/qoqnoos.jpg",
+    image: "./photos/qoqnoos.jpg",
     realPhoto: true,
     tags: ["Historic house", "Breakfast", "Near Arg"],
     placeId: "ChIJEdf1joUZAj8ROw6C3INB-rc",
@@ -521,7 +521,7 @@ export const cafes = [
     hoursFull: "Daily 09:00–24:00.",
     description:
       "A design-forward Meysam St cafe with a small outdoor space and a relaxed room. Settle in with coffee, dessert and good company.",
-    image: "/photos/kiosk.jpg",
+    image: "./photos/kiosk.jpg",
     realPhoto: true,
     tags: ["Outdoor seats", "Design", "Late"],
     placeId: "ChIJcbiBPNMZAj8RxsZMMU0Z_DY",
@@ -543,7 +543,7 @@ export const cafes = [
     hoursFull: "Sat–Thu 08:00–22:30. Friday 16:00–22:30.",
     description:
       "A specialty coffee bar beside Khajou Park, rated 4.7 by dozens of regulars. Come for precise brews, fresh beans and a park-side pause.",
-    image: "/photos/sefareshi.jpg",
+    image: "./photos/sefareshi.jpg",
     realPhoto: true,
     tags: ["Specialty", "Beans", "Park-side"],
     placeId: "ChIJ2wCMa1gYAj8RdqAWVpWZxyU",
@@ -566,7 +566,7 @@ export const cafes = [
     hoursFull: "Daily 07:00–23:30.",
     description:
       "A relaxed all-day cafe on Hamzeh that opens early and closes late. Breakfast, coffee and light meals are all on the table here.",
-    image: "/photos/bistro.jpg",
+    image: "./photos/bistro.jpg",
     realPhoto: true,
     tags: ["All-day", "Breakfast", "Late"],
     placeId: "ChIJfU1JE_MZAj8RkOyQ5nxUBUs",
@@ -588,7 +588,7 @@ export const cafes = [
     hoursFull: "Hours are not verified — call before you go.",
     description:
       "A quiet, well-priced neighbourhood cafe on Moradi Kermani St. Locals mention it for birthday meetups and long, easy conversations.",
-    image: "/photos/tehran.jpg",
+    image: "./photos/tehran.jpg",
     realPhoto: true,
     tags: ["Neighbourhood", "Quiet", "Budget-friendly"],
     placeId: "ChIJU6CnxL8ZAj8Ry_L0BCS4B_A",
@@ -610,7 +610,7 @@ export const cafes = [
     hoursFull: "Hours are not verified — check before you go.",
     description:
       "A tiny old-town cafe known locally as Pelak 13, with a handmade, heritage feel. Pair it with a wander through the historic quarter.",
-    image: "/photos/cafe13.jpg",
+    image: "./photos/cafe13.jpg",
     realPhoto: true,
     tags: ["Old town", "Homestyle", "Hidden gem"],
     placeId: "ChIJayPLTgAZAj8RbXXMB1-YU4Y",
