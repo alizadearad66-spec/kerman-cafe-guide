@@ -1,0 +1,19 @@
+{
+  "name": "Kerman Cafe Guide",
+  "short_name": "Cafe Guide",
+  "description": "A hand-picked guide to 25 cafes in Kerman, Iran — with photos, exact map locations, ratings and opening hours.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4efe6",
+  "theme_color": "#f4efe6",
+  "icons": [
+    {
+      "src": "./icons/icon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

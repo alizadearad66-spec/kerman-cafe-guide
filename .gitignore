@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.freebuff/
+*.log
+.DS_Store
+Thumbs.db
+
+# Local preview screenshots
+map-preview.png
+real-photos-preview.png
