@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="pin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33c9d1"/>
+      <stop offset="1" stop-color="#07808d"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(256 256) scale(0.68) translate(-256 -266)">
+    <path d="M256 452 C256 452 116 332 116 220 a140 140 0 1 1 280 0 C396 332 256 452 256 452 Z" fill="url(#pin)"/>
+    <circle cx="256" cy="220" r="98" fill="#0b2230"/>
+    <path d="M206 200 h100 v28 a50 50 0 0 1 -100 0 Z" fill="#ffffff"/>
+    <path d="M306 210 h12 a20 20 0 0 1 0 40 h-12" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+    <path d="M196 296 h120" fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+    <path d="M238 184 c0 -7 5 -8 5 -15" fill="none" stroke="#6bdfe5" stroke-width="11" stroke-linecap="round"/>
+    <path d="M274 184 c0 -7 5 -8 5 -15" fill="none" stroke="#6bdfe5" stroke-width="11" stroke-linecap="round"/>
+  </g>
+</svg>

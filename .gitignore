@@ -8,3 +8,15 @@ Thumbs.db
 # Local preview screenshots
 map-preview.png
 real-photos-preview.png
+
+# Android build output and local signing files
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/release/
+release/
+keystore.properties
+android/keystore/
+*.jks
+*.keystore
