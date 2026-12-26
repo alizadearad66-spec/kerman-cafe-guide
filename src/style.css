@@ -143,16 +143,16 @@ button {
   height: 42px;
   display: grid;
   place-items: center;
-  border-radius: 14px;
-  background: var(--terracotta);
+  border-radius: 12px;
+  background: linear-gradient(135deg, #143f52 0%, #081a25 100%);
   color: #ffffff;
-  box-shadow: 0 8px 18px rgba(10, 132, 145, 0.24);
+  box-shadow: 0 8px 18px rgba(8, 26, 37, 0.28), inset 0 0 0 1px rgba(111, 214, 220, 0.18);
 }
 
-.brand-mark .icon {
-  width: 23px;
-  height: 23px;
-  stroke-width: 1.7;
+.brand-mark svg {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .brand-text {
@@ -2397,7 +2397,7 @@ button {
   .brand-mark {
     width: 38px;
     height: 38px;
-    border-radius: 12px;
+    border-radius: 11px;
   }
 
   .brand-text strong {

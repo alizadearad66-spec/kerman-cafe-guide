@@ -38,6 +38,24 @@ function icon(name, extra = "") {
   return `<svg class="icon ${extra}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ""}</svg>`;
 }
 
+function brandMark() {
+  return `<svg viewBox="88 56 336 424" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="bm-pin" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#33c9d1"/>
+        <stop offset="1" stop-color="#07808d"/>
+      </linearGradient>
+    </defs>
+    <path d="M256 452 C256 452 116 332 116 220 a140 140 0 1 1 280 0 C396 332 256 452 256 452 Z" fill="url(#bm-pin)"/>
+    <circle cx="256" cy="220" r="98" fill="#0b2230"/>
+    <path d="M206 200 h100 v28 a50 50 0 0 1 -100 0 Z" fill="#ffffff"/>
+    <path d="M306 210 h12 a20 20 0 0 1 0 40 h-12" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+    <path d="M196 296 h120" fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+    <path d="M238 184 c0 -7 5 -8 5 -15" fill="none" stroke="#6bdfe5" stroke-width="11" stroke-linecap="round"/>
+    <path d="M274 184 c0 -7 5 -8 5 -15" fill="none" stroke="#6bdfe5" stroke-width="11" stroke-linecap="round"/>
+  </svg>`;
+}
+
 const ratedCafes = cafes.filter((c) => c.rating !== null);
 const averageRating = (
   ratedCafes.reduce((sum, c) => sum + c.rating, 0) / ratedCafes.length
@@ -115,7 +133,7 @@ function buildApp() {
     <header class="site-header" id="top">
       <div class="container header-inner">
         <a class="brand" href="#top" aria-label="Kerman Cafe Guide home">
-          <span class="brand-mark">${icon("coffee")}</span>
+          <span class="brand-mark">${brandMark()}</span>
           <span class="brand-text"><strong>Kerman</strong><span>Cafe Guide</span></span>
         </a>
         <nav class="main-nav" aria-label="Primary">
@@ -286,7 +304,7 @@ function buildApp() {
       <div class="container footer-grid">
         <div class="footer-brand">
           <a class="brand brand-light" href="#top" aria-label="Kerman Cafe Guide home">
-            <span class="brand-mark">${icon("coffee")}</span>
+            <span class="brand-mark">${brandMark()}</span>
             <span class="brand-text"><strong>Kerman</strong><span>Cafe Guide</span></span>
           </a>
           <p>A small, independent guide to the cafes of Kerman. Built for slow mornings, long conversations and one more cup.</p>
