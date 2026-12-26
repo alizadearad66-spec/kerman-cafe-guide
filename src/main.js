@@ -12,8 +12,6 @@ import {
 const CATEGORY_LABEL = Object.fromEntries(categories.map((c) => [c.id, c.label]));
 
 const ICONS = {
-  coffee:
-    '<path d="M5 8h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V8Z"/><path d="M16 10h2a3 3 0 0 1 0 6h-2"/><path d="M8 4c0-1 1-1 1-2M12 4c0-1 1-1 1-2"/>',
   pin: '<path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/>',
   star: '<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9L12 3Z" fill="currentColor" stroke="none"/>',
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/>',
@@ -172,10 +170,12 @@ function buildApp() {
                 <svg viewBox="0 0 120 120">
                   <defs><path id="stamp-circle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs>
                   <text><textPath href="#stamp-circle" startOffset="0">KERMAN CAFE GUIDE · 2026 · </textPath></text>
-                  <circle cx="60" cy="60" r="23" />
-                  <path d="M49 55h18v9a7 7 0 0 1-7 7h-4a7 7 0 0 1-7-7v-9Z" />
-                  <path d="M67 58h3a4 4 0 0 1 0 8h-3" />
-                  <path d="M54 50c0-2 2-2 2-4M59 50c0-2 2-2 2-4M64 50c0-2 2-2 2-4" />
+                  <circle class="stamp-ring" cx="60" cy="60" r="23" />
+                  <path class="stamp-pin" d="M60 74 C60 74 49.5 65 49.5 56.6 a10.5 10.5 0 1 1 21 0 C70.5 65 60 74 60 74 Z" />
+                  <circle class="stamp-disc" cx="60" cy="56.55" r="7.35" />
+                  <path class="stamp-cup" d="M56.25 55.05 h7.5 v2.1 a3.75 3.75 0 0 1 -7.5 0 Z" />
+                  <path class="stamp-handle" d="M63.75 55.8 h0.9 a1.5 1.5 0 0 1 0 3 h-0.9" />
+                  <path class="stamp-saucer" d="M55.5 62.25 h9" />
                 </svg>
               </div>
             </div>
@@ -240,7 +240,7 @@ function buildApp() {
           <div id="cafe-grid" class="cafe-grid"></div>
 
           <div id="empty-state" class="empty-state" hidden>
-            <span class="empty-icon">${icon("coffee")}</span>
+            <span class="empty-icon">${brandMark()}</span>
             <h3>No cafes match that search.</h3>
             <p>Try a different area or clear the filters to see all ${cafes.length} cafes.</p>
             <button class="btn btn-dark" type="button" data-clear-filters>Clear filters</button>

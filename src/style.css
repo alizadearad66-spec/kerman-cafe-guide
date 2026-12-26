@@ -525,18 +525,37 @@ button {
   letter-spacing: 1.55px;
 }
 
-.hero-stamp circle {
+.hero-stamp .stamp-ring {
   fill: rgba(10, 132, 145, 0.09);
   stroke: var(--terracotta);
   stroke-width: 1.2;
 }
 
-.hero-stamp path {
+.hero-stamp .stamp-pin {
+  fill: var(--terracotta);
+}
+
+.hero-stamp .stamp-disc {
+  fill: var(--ink);
+}
+
+.hero-stamp .stamp-cup {
+  fill: #ffffff;
+}
+
+.hero-stamp .stamp-handle,
+.hero-stamp .stamp-saucer {
   fill: none;
-  stroke: var(--terracotta);
-  stroke-width: 2;
+  stroke: #ffffff;
   stroke-linecap: round;
-  stroke-linejoin: round;
+}
+
+.hero-stamp .stamp-handle {
+  stroke-width: 1.1;
+}
+
+.hero-stamp .stamp-saucer {
+  stroke-width: 1;
 }
 
 .hero-pick {
@@ -1236,9 +1255,10 @@ button {
   color: var(--terracotta);
 }
 
-.empty-icon .icon {
-  width: 25px;
-  height: 25px;
+.empty-icon svg {
+  display: block;
+  width: 28px;
+  height: 35px;
 }
 
 .empty-state h3 {
