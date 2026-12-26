@@ -33,7 +33,7 @@ Kerman Cafe Guide
 غذا و نوشیدنی (Food & Drink)
 
 ## ایمیل تماس
-REPLACE_WITH_YOUR_EMAIL
+alizadearad66@gmail.com
 
 ## نشانی سیاست حفظ حریم خصوصی
 https://alizadearad66-spec.github.io/kerman-cafe-guide/privacy.html

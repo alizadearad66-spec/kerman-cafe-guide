@@ -33,7 +33,7 @@ Map data © OpenStreetMap contributors.
 Food & Drink
 
 ## Contact email
-REPLACE_WITH_YOUR_EMAIL
+alizadearad66@gmail.com
 
 ## Privacy policy URL
 https://alizadearad66-spec.github.io/kerman-cafe-guide/privacy.html
