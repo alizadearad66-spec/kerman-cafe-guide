@@ -980,8 +980,8 @@ renderCafes();
 updateNeighborhoodState();
 initMap();
 
-// PWA: register service worker
-if ('serviceWorker' in navigator) {
+// PWA: register service worker (not inside the Android app shell)
+if ('serviceWorker' in navigator && location.hostname !== 'appassets.androidplatform.net') {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {});
   });

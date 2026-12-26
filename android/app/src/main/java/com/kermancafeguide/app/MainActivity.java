@@ -3,6 +3,7 @@ package com.kermancafeguide.app;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
+import android.content.res.AssetManager;
 import android.graphics.Color;
 import android.graphics.Insets;
 import android.net.Uri;
@@ -16,13 +17,24 @@ import android.view.WindowInsets;
 import android.view.WindowInsetsController;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
+import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 
+import java.io.IOException;
+import java.io.InputStream;
+import java.util.HashMap;
+import java.util.Locale;
+import java.util.Map;
+
 public class MainActivity extends Activity {
-    private static final String HOME = "file:///android_asset/www/index.html";
+    // WebView does not run module scripts from file:// URLs, so the bundled site
+    // is served from a virtual https origin through shouldInterceptRequest.
+    private static final String APP_HOST = "appassets.androidplatform.net";
+    private static final String APP_ROOT = "https://" + APP_HOST + "/www/";
+    private static final String HOME = APP_ROOT + "index.html";
     private static final int BG = Color.parseColor("#eef4f6");
 
     private WebView web;
@@ -40,7 +52,7 @@ public class MainActivity extends Activity {
         settings.setDatabaseEnabled(true);
         settings.setUseWideViewPort(true);
         settings.setLoadWithOverviewMode(true);
-        settings.setAllowFileAccess(true);
+        settings.setAllowFileAccess(false);
         settings.setAllowContentAccess(false);
         settings.setMediaPlaybackRequiresUserGesture(false);
         settings.setSupportMultipleWindows(true);
@@ -48,6 +60,15 @@ public class MainActivity extends Activity {
         settings.setCacheMode(WebSettings.LOAD_DEFAULT);
 
         web.setWebViewClient(new WebViewClient() {
+            @Override
+            public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
+                Uri uri = request.getUrl();
+                if (uri == null || !APP_HOST.equalsIgnoreCase(uri.getHost())) {
+                    return null;
+                }
+                return serveAsset(uri.getPath());
+            }
+
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 return openExternally(request.getUrl());
@@ -156,6 +177,9 @@ public class MainActivity extends Activity {
             return false;
         }
         scheme = scheme.toLowerCase();
+        if (APP_HOST.equalsIgnoreCase(uri.getHost())) {
+            return false;
+        }
         if (scheme.equals("file") || scheme.equals("about") || scheme.equals("data")
                 || scheme.equals("blob") || scheme.equals("javascript")) {
             return false;
@@ -168,6 +192,83 @@ public class MainActivity extends Activity {
             // No app can handle this link. Stay on the page.
         }
         return true;
+    }
+
+    private WebResourceResponse serveAsset(String path) {
+        if (path == null || !path.startsWith("/www/")) {
+            return notFound();
+        }
+        String rel = path.substring("/www/".length());
+        if (rel.isEmpty() || rel.endsWith("/")) {
+            rel = rel + "index.html";
+        }
+        if (rel.contains("..")) {
+            return notFound();
+        }
+        String mime = mimeType(rel);
+        Map<String, String> headers = new HashMap<>();
+        headers.put("Cache-Control", "no-cache");
+        AssetManager assets = getAssets();
+        try {
+            InputStream in = assets.open("www/" + rel);
+            return new WebResourceResponse(mime, "utf-8", 200, "OK", headers, in);
+        } catch (IOException e) {
+            // Missing file inside www/. Try the single-page fallback for extension-less routes.
+            if (!rel.contains(".")) {
+                try {
+                    InputStream in = assets.open("www/index.html");
+                    return new WebResourceResponse("text/html", "utf-8", 200, "OK", headers, in);
+                } catch (IOException ignored) {
+                    // Fall through to 404.
+                }
+            }
+            return notFound();
+        }
+    }
+
+    private WebResourceResponse notFound() {
+        return new WebResourceResponse("text/plain", "utf-8", 404, "Not Found", new HashMap<>(), null);
+    }
+
+    private static String mimeType(String file) {
+        int dot = file.lastIndexOf('.');
+        String ext = dot >= 0 ? file.substring(dot + 1).toLowerCase(Locale.ROOT) : "";
+        switch (ext) {
+            case "html":
+            case "htm":
+                return "text/html";
+            case "js":
+            case "mjs":
+                return "application/javascript";
+            case "css":
+                return "text/css";
+            case "json":
+            case "map":
+                return "application/json";
+            case "webmanifest":
+                return "application/manifest+json";
+            case "svg":
+                return "image/svg+xml";
+            case "png":
+                return "image/png";
+            case "jpg":
+            case "jpeg":
+                return "image/jpeg";
+            case "webp":
+                return "image/webp";
+            case "ico":
+                return "image/x-icon";
+            case "woff":
+                return "font/woff";
+            case "woff2":
+                return "font/woff2";
+            case "ttf":
+                return "font/ttf";
+            case "txt":
+                return "text/plain";
+            default:
+                return "application/octet-stream";
+        }
     }
 
     @Override
