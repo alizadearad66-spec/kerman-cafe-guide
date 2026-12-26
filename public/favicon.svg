@@ -1,7 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#0a8491"/>
-  <path d="M17 27h24v11a10 10 0 0 1-10 10h-4a10 10 0 0 1-10-10V27Z" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"/>
-  <path d="M41 30h4a5 5 0 0 1 0 10h-4" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M23 20c0-3 3-3 3-6M30 20c0-3 3-3 3-6M37 20c0-3 3-3 3-6" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
-  <path d="M15 51h30" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#143f52"/>
+      <stop offset="1" stop-color="#081a25"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33c9d1"/>
+      <stop offset="1" stop-color="#07808d"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M256 440 C256 440 132 328 132 224 a124 124 0 1 1 248 0 C380 328 256 440 256 440 Z" fill="url(#pin)"/>
+  <circle cx="256" cy="224" r="88" fill="#0b2230"/>
+  <path d="M212 206 h88 v25 a44 44 0 0 1 -88 0 Z" fill="#ffffff"/>
+  <path d="M300 215 h10 a18 18 0 0 1 0 36 h-10" fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+  <path d="M204 290 h104" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <path d="M240 192 c0 -6 4 -7 4 -13" fill="none" stroke="#6bdfe5" stroke-width="10" stroke-linecap="round"/>
+  <path d="M272 192 c0 -6 4 -7 4 -13" fill="none" stroke="#6bdfe5" stroke-width="10" stroke-linecap="round"/>
 </svg>
