@@ -1,4 +1,4 @@
-const CACHE = 'kerman-cafe-v5';
+const CACHE = 'kerman-cafe-v6';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
