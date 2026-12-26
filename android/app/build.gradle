@@ -67,6 +67,8 @@ tasks.register('copyWebAssets', Sync) {
         if (!webDist.exists() || !new File(webDist, 'index.html').exists()) {
             throw new GradleException('dist/index.html not found. Run "npm run build" in the project root first.')
         }
+        // Remove leftovers from earlier builds so only www/ is packaged.
+        delete(generatedAssetsRoot)
     }
 }
 
