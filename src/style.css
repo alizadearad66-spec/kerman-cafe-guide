@@ -1,23 +1,23 @@
 :root {
-  --cream: #f4efe6;
-  --cream-deep: #ebe4d8;
-  --paper: #fffaf2;
-  --ink: #1f1a15;
-  --ink-soft: #2c241d;
-  --muted: #75695d;
-  --terracotta: #c2552f;
-  --terracotta-deep: #a94422;
-  --olive: #53613d;
-  --gold: #d7a14a;
-  --sand: #efe2cf;
-  --line: rgba(42, 33, 26, 0.12);
-  --line-strong: rgba(42, 33, 26, 0.22);
+  --cream: #eef4f6;
+  --cream-deep: #dde9ed;
+  --paper: #ffffff;
+  --ink: #0e2430;
+  --ink-soft: #18323f;
+  --muted: #5a717d;
+  --terracotta: #0a8491;
+  --terracotta-deep: #07666f;
+  --olive: #1a6b7a;
+  --gold: #6fd6dc;
+  --sand: #d5ebee;
+  --line: rgba(14, 36, 48, 0.12);
+  --line-strong: rgba(14, 36, 48, 0.22);
   --display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --sans: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
   --container: 1240px;
   --radius-xl: 32px;
   --radius-lg: 24px;
-  --shadow-soft: 0 24px 55px rgba(42, 33, 26, 0.1);
+  --shadow-soft: 0 24px 55px rgba(14, 36, 48, 0.1);
 }
 
 *,
@@ -71,7 +71,7 @@ button {
 
 ::selection {
   background: var(--terracotta);
-  color: #fff9f0;
+  color: #f2fbfc;
 }
 
 :focus-visible {
@@ -109,7 +109,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(244, 239, 230, 0.82);
+  background: rgba(238, 244, 246, 0.82);
   -webkit-backdrop-filter: blur(16px);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid transparent;
@@ -117,9 +117,9 @@ button {
 }
 
 .site-header.is-scrolled {
-  background: rgba(244, 239, 230, 0.95);
+  background: rgba(238, 244, 246, 0.95);
   border-color: var(--line);
-  box-shadow: 0 8px 30px rgba(42, 33, 26, 0.05);
+  box-shadow: 0 8px 30px rgba(14, 36, 48, 0.05);
 }
 
 .header-inner {
@@ -145,8 +145,8 @@ button {
   place-items: center;
   border-radius: 14px;
   background: var(--terracotta);
-  color: #fff8ec;
-  box-shadow: 0 8px 18px rgba(194, 85, 47, 0.24);
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(10, 132, 145, 0.24);
 }
 
 .brand-mark .icon {
@@ -243,8 +243,8 @@ button {
   padding: clamp(42px, 7vw, 82px) 0 clamp(62px, 8vw, 104px);
   overflow: hidden;
   background:
-    radial-gradient(900px 600px at 88% 12%, rgba(215, 161, 74, 0.2), transparent 65%),
-    radial-gradient(700px 520px at 0% 80%, rgba(194, 85, 47, 0.08), transparent 65%);
+    radial-gradient(900px 600px at 88% 12%, rgba(111, 214, 220, 0.2), transparent 65%),
+    radial-gradient(700px 520px at 0% 80%, rgba(10, 132, 145, 0.08), transparent 65%);
 }
 
 .hero-orbit {
@@ -254,7 +254,7 @@ button {
   width: 760px;
   height: 760px;
   border-radius: 50%;
-  border: 1px solid rgba(194, 85, 47, 0.16);
+  border: 1px solid rgba(10, 132, 145, 0.16);
   pointer-events: none;
 }
 
@@ -263,7 +263,7 @@ button {
   content: "";
   position: absolute;
   border-radius: 50%;
-  border: 1px dashed rgba(194, 85, 47, 0.16);
+  border: 1px dashed rgba(10, 132, 145, 0.16);
 }
 
 .hero-orbit::before {
@@ -273,7 +273,7 @@ button {
 .hero-orbit::after {
   inset: 120px;
   border-style: solid;
-  border-color: rgba(215, 161, 74, 0.22);
+  border-color: rgba(111, 214, 220, 0.22);
 }
 
 .hero-grid {
@@ -329,7 +329,7 @@ button {
 .hero-lede {
   max-width: 530px;
   margin: 0;
-  color: #5d5248;
+  color: #46606c;
   font-size: clamp(15px, 1.6vw, 17px);
   line-height: 1.72;
 }
@@ -369,24 +369,24 @@ button {
 
 .btn-primary {
   background: var(--terracotta);
-  color: #fff9f0;
-  box-shadow: 0 12px 26px rgba(194, 85, 47, 0.24);
+  color: #f2fbfc;
+  box-shadow: 0 12px 26px rgba(10, 132, 145, 0.24);
 }
 
 .btn-primary:hover {
   background: var(--terracotta-deep);
-  box-shadow: 0 15px 30px rgba(194, 85, 47, 0.3);
+  box-shadow: 0 15px 30px rgba(10, 132, 145, 0.3);
 }
 
 .btn-ghost {
   border-color: var(--line-strong);
-  background: rgba(255, 250, 242, 0.45);
+  background: rgba(255, 255, 255, 0.45);
   color: var(--ink);
 }
 
 .btn-ghost:hover {
   background: var(--paper);
-  border-color: rgba(42, 33, 26, 0.35);
+  border-color: rgba(14, 36, 48, 0.35);
 }
 
 .btn-dark {
@@ -411,14 +411,14 @@ button {
 }
 
 .btn-ghost-dark:hover {
-  background: rgba(42, 33, 26, 0.06);
-  border-color: rgba(42, 33, 26, 0.36);
+  background: rgba(14, 36, 48, 0.06);
+  border-color: rgba(14, 36, 48, 0.36);
 }
 
 .btn-ghost-dark.is-copied {
   background: var(--olive);
   border-color: var(--olive);
-  color: #fff9f0;
+  color: #f2fbfc;
 }
 
 .hero-stats {
@@ -467,7 +467,7 @@ button {
   position: relative;
   border-radius: 240px 240px 32px 32px;
   background: var(--cream-deep);
-  box-shadow: 0 34px 70px rgba(42, 33, 26, 0.18);
+  box-shadow: 0 34px 70px rgba(14, 36, 48, 0.18);
 }
 
 .hero-photo {
@@ -476,7 +476,7 @@ button {
   aspect-ratio: 4 / 5;
   object-fit: cover;
   border-radius: inherit;
-  border: 8px solid rgba(255, 250, 242, 0.65);
+  border: 8px solid rgba(255, 255, 255, 0.65);
 }
 
 .hero .photo-note {
@@ -486,7 +486,7 @@ button {
   z-index: 3;
   padding: 5px 8px;
   border-radius: 7px;
-  background: rgba(20, 16, 12, 0.44);
+  background: rgba(8, 22, 31, 0.44);
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
   color: rgba(255, 255, 255, 0.88);
@@ -507,7 +507,7 @@ button {
   border-radius: 50%;
   background: var(--paper);
   color: var(--ink);
-  box-shadow: 0 12px 28px rgba(42, 33, 26, 0.16);
+  box-shadow: 0 12px 28px rgba(14, 36, 48, 0.16);
   animation: gentleSpin 26s linear infinite;
 }
 
@@ -526,7 +526,7 @@ button {
 }
 
 .hero-stamp circle {
-  fill: rgba(194, 85, 47, 0.09);
+  fill: rgba(10, 132, 145, 0.09);
   stroke: var(--terracotta);
   stroke-width: 1.2;
 }
@@ -551,10 +551,10 @@ button {
   padding: 11px 12px;
   border: 1px solid rgba(255, 255, 255, 0.7);
   border-radius: 20px;
-  background: rgba(255, 250, 242, 0.94);
+  background: rgba(255, 255, 255, 0.94);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
-  box-shadow: 0 18px 40px rgba(42, 33, 26, 0.18);
+  box-shadow: 0 18px 40px rgba(14, 36, 48, 0.18);
 }
 
 .hero-pick img {
@@ -648,7 +648,7 @@ button {
   border: 1px solid var(--line);
   border-radius: 16px;
   background: var(--paper);
-  box-shadow: 0 14px 30px rgba(42, 33, 26, 0.13);
+  box-shadow: 0 14px 30px rgba(14, 36, 48, 0.13);
   font-size: 10.5px;
   line-height: 1.35;
   color: var(--muted);
@@ -768,7 +768,7 @@ button {
   height: 21px;
   padding: 0 5px;
   border-radius: 999px;
-  background: rgba(42, 33, 26, 0.07);
+  background: rgba(14, 36, 48, 0.07);
   color: var(--muted);
   font-size: 10px;
   font-weight: 700;
@@ -781,7 +781,7 @@ button {
 }
 
 .chip.is-active span {
-  background: rgba(255, 250, 242, 0.16);
+  background: rgba(255, 255, 255, 0.16);
   color: var(--cream);
 }
 
@@ -805,8 +805,8 @@ button {
 }
 
 .search-box:focus-within {
-  border-color: rgba(194, 85, 47, 0.65);
-  box-shadow: 0 0 0 4px rgba(194, 85, 47, 0.1);
+  border-color: rgba(10, 132, 145, 0.65);
+  box-shadow: 0 0 0 4px rgba(10, 132, 145, 0.1);
 }
 
 .search-box > .icon {
@@ -828,7 +828,7 @@ button {
 }
 
 .search-box input::placeholder {
-  color: #988b7d;
+  color: #8ba3ae;
 }
 
 .search-box input::-webkit-search-cancel-button {
@@ -843,7 +843,7 @@ button {
   flex-shrink: 0;
   border: 1px solid var(--line);
   border-radius: 7px;
-  background: rgba(42, 33, 26, 0.035);
+  background: rgba(14, 36, 48, 0.035);
   color: var(--muted);
   font-family: var(--sans);
   font-size: 11px;
@@ -876,8 +876,8 @@ button {
 }
 
 .select-wrap select:focus-visible {
-  border-color: rgba(194, 85, 47, 0.65);
-  box-shadow: 0 0 0 4px rgba(194, 85, 47, 0.1);
+  border-color: rgba(10, 132, 145, 0.65);
+  box-shadow: 0 0 0 4px rgba(10, 132, 145, 0.1);
 }
 
 .select-wrap > .icon {
@@ -940,17 +940,17 @@ button {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border: 1px solid rgba(42, 33, 26, 0.09);
+  border: 1px solid rgba(14, 36, 48, 0.09);
   border-radius: 26px;
   background: var(--paper);
-  box-shadow: 0 4px 14px rgba(42, 33, 26, 0.03);
+  box-shadow: 0 4px 14px rgba(14, 36, 48, 0.03);
   transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
 .cafe-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(194, 85, 47, 0.26);
-  box-shadow: 0 24px 50px rgba(42, 33, 26, 0.11);
+  border-color: rgba(10, 132, 145, 0.26);
+  box-shadow: 0 24px 50px rgba(14, 36, 48, 0.11);
 }
 
 .card-media {
@@ -977,7 +977,7 @@ button {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(180deg, rgba(20, 16, 12, 0.25) 0%, transparent 32%, transparent 70%, rgba(20, 16, 12, 0.25) 100%);
+  background: linear-gradient(180deg, rgba(8, 22, 31, 0.25) 0%, transparent 32%, transparent 70%, rgba(8, 22, 31, 0.25) 100%);
   pointer-events: none;
 }
 
@@ -999,10 +999,10 @@ button {
   max-width: calc(100% - 100px);
   padding: 7px 11px;
   border-radius: 999px;
-  background: rgba(25, 20, 16, 0.78);
+  background: rgba(8, 22, 31, 0.78);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
-  color: #fff9f0;
+  color: #f2fbfc;
   font-size: 9.5px;
   font-weight: 700;
   letter-spacing: 0.075em;
@@ -1022,7 +1022,7 @@ button {
   padding: 7px 10px;
   border-radius: 999px;
   background: var(--paper);
-  box-shadow: 0 5px 14px rgba(20, 16, 12, 0.13);
+  box-shadow: 0 5px 14px rgba(8, 22, 31, 0.13);
   color: var(--ink);
   font-size: 11.5px;
   font-weight: 700;
@@ -1048,7 +1048,7 @@ button {
   z-index: 3;
   padding: 4px 7px;
   border-radius: 6px;
-  background: rgba(20, 16, 12, 0.4);
+  background: rgba(8, 22, 31, 0.4);
   color: rgba(255, 255, 255, 0.8);
   font-size: 8px;
   font-weight: 600;
@@ -1126,7 +1126,7 @@ button {
 }
 
 .persian {
-  color: #94877a;
+  color: #87a0ab;
   font-family: Tahoma, "Segoe UI", sans-serif;
   font-size: 11.5px;
   line-height: 1.6;
@@ -1134,7 +1134,7 @@ button {
 
 .card-desc {
   margin: 0;
-  color: #60554b;
+  color: #46606c;
   font-size: 13px;
   line-height: 1.68;
 }
@@ -1148,8 +1148,8 @@ button {
 .card-tags span {
   padding: 4px 8px;
   border-radius: 999px;
-  background: rgba(42, 33, 26, 0.055);
-  color: #695d52;
+  background: rgba(14, 36, 48, 0.055);
+  color: #4d6a77;
   font-size: 10px;
   font-weight: 500;
   line-height: 1.4;
@@ -1221,7 +1221,7 @@ button {
   padding: 62px 24px;
   border: 1px dashed var(--line-strong);
   border-radius: var(--radius-lg);
-  background: rgba(255, 250, 242, 0.5);
+  background: rgba(255, 255, 255, 0.5);
   text-align: center;
 }
 
@@ -1232,7 +1232,7 @@ button {
   height: 54px;
   margin-bottom: 14px;
   border-radius: 50%;
-  background: rgba(194, 85, 47, 0.1);
+  background: rgba(10, 132, 145, 0.1);
   color: var(--terracotta);
 }
 
@@ -1268,10 +1268,10 @@ button {
   padding: clamp(42px, 6vw, 74px) clamp(22px, 5vw, 58px) clamp(30px, 4vw, 40px);
   border-radius: 42px;
   background:
-    radial-gradient(640px 400px at 92% 8%, rgba(194, 85, 47, 0.26), transparent 68%),
-    linear-gradient(145deg, #211b16 0%, #191511 100%);
+    radial-gradient(640px 400px at 92% 8%, rgba(10, 132, 145, 0.26), transparent 68%),
+    linear-gradient(145deg, #0e2634 0%, #0a1b26 100%);
   color: var(--cream);
-  box-shadow: 0 30px 70px rgba(31, 26, 21, 0.22);
+  box-shadow: 0 30px 70px rgba(14, 36, 48, 0.22);
 }
 
 .neighborhood-glow {
@@ -1281,7 +1281,7 @@ button {
   width: 480px;
   height: 480px;
   border-radius: 50%;
-  border: 1px solid rgba(215, 161, 74, 0.16);
+  border: 1px solid rgba(111, 214, 220, 0.16);
   pointer-events: none;
 }
 
@@ -1290,7 +1290,7 @@ button {
   position: absolute;
   inset: 52px;
   border-radius: 50%;
-  border: 1px dashed rgba(215, 161, 74, 0.16);
+  border: 1px dashed rgba(111, 214, 220, 0.16);
 }
 
 .neighborhoods-panel .eyebrow {
@@ -1307,7 +1307,7 @@ button {
 }
 
 .neighborhoods-panel .section-lede {
-  color: rgba(244, 239, 230, 0.64);
+  color: rgba(238, 244, 246, 0.64);
 }
 
 .neighborhood-grid {
@@ -1326,9 +1326,9 @@ button {
   min-height: 258px;
   padding: 20px;
   overflow: hidden;
-  border: 1px solid rgba(255, 250, 242, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 24px;
-  background: #2a221c;
+  background: #163542;
   color: var(--cream);
   font-family: var(--sans);
   text-align: left;
@@ -1339,13 +1339,13 @@ button {
 
 .neighborhood-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(255, 250, 242, 0.36);
+  border-color: rgba(255, 255, 255, 0.36);
   box-shadow: 0 22px 40px rgba(0, 0, 0, 0.25);
 }
 
 .neighborhood-card.is-active {
   border-color: var(--gold);
-  box-shadow: 0 0 0 2px rgba(215, 161, 74, 0.32);
+  box-shadow: 0 0 0 2px rgba(111, 214, 220, 0.32);
 }
 
 .neighborhood-card > img {
@@ -1366,7 +1366,7 @@ button {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(180deg, rgba(16, 12, 9, 0.15) 0%, rgba(16, 12, 9, 0.42) 46%, rgba(16, 12, 9, 0.92) 100%);
+  background: linear-gradient(180deg, rgba(6, 18, 26, 0.15) 0%, rgba(6, 18, 26, 0.42) 46%, rgba(6, 18, 26, 0.92) 100%);
 }
 
 .neighborhood-count {
@@ -1374,9 +1374,9 @@ button {
   top: 15px;
   left: 15px;
   padding: 6px 10px;
-  border: 1px solid rgba(255, 250, 242, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 999px;
-  background: rgba(20, 16, 12, 0.5);
+  background: rgba(8, 22, 31, 0.5);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   color: var(--cream);
@@ -1394,7 +1394,7 @@ button {
   width: 33px;
   height: 33px;
   border-radius: 50%;
-  background: rgba(255, 250, 242, 0.14);
+  background: rgba(255, 255, 255, 0.14);
   color: var(--cream);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
@@ -1428,7 +1428,7 @@ button {
 
 .neighborhood-body > span {
   max-width: 300px;
-  color: rgba(255, 250, 242, 0.75);
+  color: rgba(255, 255, 255, 0.75);
   font-size: 12px;
   line-height: 1.55;
 }
@@ -1442,11 +1442,11 @@ button {
   gap: 10px 16px;
   margin-top: 24px;
   padding-top: 20px;
-  border-top: 1px solid rgba(255, 250, 242, 0.12);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .neighborhood-more > span {
-  color: rgba(255, 250, 242, 0.5);
+  color: rgba(255, 255, 255, 0.5);
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -1461,10 +1461,10 @@ button {
 
 .area-link {
   padding: 6px 11px;
-  border: 1px solid rgba(255, 250, 242, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 999px;
   background: transparent;
-  color: rgba(255, 250, 242, 0.82);
+  color: rgba(255, 255, 255, 0.82);
   font-size: 11px;
   font-weight: 500;
   cursor: pointer;
@@ -1530,7 +1530,7 @@ button {
   overflow-y: auto;
   padding: 8px;
   scrollbar-width: thin;
-  scrollbar-color: rgba(42, 33, 26, 0.22) transparent;
+  scrollbar-color: rgba(14, 36, 48, 0.22) transparent;
 }
 
 .map-item {
@@ -1550,7 +1550,7 @@ button {
 }
 
 .map-item:hover {
-  background: rgba(42, 33, 26, 0.055);
+  background: rgba(14, 36, 48, 0.055);
 }
 
 .map-item.is-active {
@@ -1564,7 +1564,7 @@ button {
   height: 28px;
   flex-shrink: 0;
   border-radius: 50%;
-  background: rgba(42, 33, 26, 0.07);
+  background: rgba(14, 36, 48, 0.07);
   color: var(--muted);
   font-size: 9.5px;
   font-weight: 700;
@@ -1573,7 +1573,7 @@ button {
 
 .map-item.is-active .map-num {
   background: var(--terracotta);
-  color: #fff9f0;
+  color: #f2fbfc;
 }
 
 .map-item-text {
@@ -1621,7 +1621,7 @@ button {
 .map-wrap {
   position: relative;
   min-height: 620px;
-  background: #e6dfd2;
+  background: #dbe8ec;
 }
 
 #cafe-map {
@@ -1630,7 +1630,7 @@ button {
   z-index: 1;
   width: 100%;
   height: 100%;
-  background: #e6dfd2;
+  background: #dbe8ec;
   font-family: var(--sans);
 }
 
@@ -1649,8 +1649,8 @@ button {
   padding: 0 14px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(255, 250, 242, 0.95);
-  box-shadow: 0 5px 16px rgba(20, 16, 12, 0.12);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 5px 16px rgba(8, 22, 31, 0.12);
   color: var(--ink);
   font-family: var(--sans);
   font-size: 11.5px;
@@ -1681,8 +1681,8 @@ button {
   gap: 7px;
   padding: 9px 13px;
   border-radius: 999px;
-  background: rgba(255, 250, 242, 0.94);
-  box-shadow: 0 5px 16px rgba(20, 16, 12, 0.14);
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 5px 16px rgba(8, 22, 31, 0.14);
   color: var(--ink);
   font-size: 10.5px;
   font-weight: 600;
@@ -1695,7 +1695,7 @@ button {
   height: 8px;
   border-radius: 50%;
   background: var(--terracotta);
-  box-shadow: 0 0 0 3px rgba(194, 85, 47, 0.2);
+  box-shadow: 0 0 0 3px rgba(10, 132, 145, 0.2);
 }
 
 /* Leaflet overrides */
@@ -1709,16 +1709,16 @@ button {
   place-items: center;
   width: 36px;
   height: 36px;
-  border: 2px solid #fffaf2;
+  border: 2px solid #ffffff;
   border-radius: 50% 50% 50% 0;
   background: var(--ink);
-  box-shadow: 0 7px 15px rgba(20, 16, 12, 0.32);
+  box-shadow: 0 7px 15px rgba(8, 22, 31, 0.32);
   transform: rotate(-45deg);
   transition: background 0.22s ease, transform 0.22s ease;
 }
 
 .cafe-marker span {
-  color: #fff8ec;
+  color: #ffffff;
   font-family: var(--sans);
   font-size: 9.5px;
   font-weight: 700;
@@ -1734,25 +1734,25 @@ button {
 .cafe-marker-wrap.is-active .cafe-marker {
   background: var(--terracotta);
   transform: rotate(-45deg) scale(1.16);
-  box-shadow: 0 8px 18px rgba(194, 85, 47, 0.45);
+  box-shadow: 0 8px 18px rgba(10, 132, 145, 0.45);
 }
 
 .leaflet-container {
-  background: #e6dfd2;
+  background: #dbe8ec;
 }
 
 .leaflet-control-zoom {
   border: 0 !important;
   border-radius: 12px !important;
   overflow: hidden;
-  box-shadow: 0 5px 16px rgba(20, 16, 12, 0.16) !important;
+  box-shadow: 0 5px 16px rgba(8, 22, 31, 0.16) !important;
   margin: 0 16px 16px 0 !important;
 }
 
 .leaflet-control-zoom a {
   width: 36px !important;
   height: 36px !important;
-  background: rgba(255, 250, 242, 0.96) !important;
+  background: rgba(255, 255, 255, 0.96) !important;
   color: var(--ink) !important;
   font-family: var(--sans) !important;
   font-size: 18px !important;
@@ -1769,7 +1769,7 @@ button {
   margin: 0 10px 8px 0 !important;
   padding: 3px 8px !important;
   border-radius: 8px 0 0 0;
-  background: rgba(255, 250, 242, 0.82) !important;
+  background: rgba(255, 255, 255, 0.82) !important;
   color: var(--muted) !important;
   font-family: var(--sans) !important;
   font-size: 9px !important;
@@ -1786,7 +1786,7 @@ button {
   padding: 0;
   border-radius: 20px;
   background: var(--paper);
-  box-shadow: 0 20px 45px rgba(20, 16, 12, 0.24);
+  box-shadow: 0 20px 45px rgba(8, 22, 31, 0.24);
 }
 
 .leaflet-popup-content {
@@ -1809,8 +1809,8 @@ button {
   height: 24px;
   padding: 0;
   border-radius: 50%;
-  background: rgba(20, 16, 12, 0.62);
-  color: #fff9f0;
+  background: rgba(8, 22, 31, 0.62);
+  color: #f2fbfc;
   font-family: var(--sans);
   font-size: 17px;
   line-height: 1;
@@ -1918,7 +1918,7 @@ button {
 .modal-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(22, 17, 13, 0.64);
+  background: rgba(8, 22, 31, 0.64);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   animation: fadeIn 0.25s ease both;
@@ -1950,8 +1950,8 @@ button {
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: rgba(20, 16, 12, 0.62);
-  color: #fff9f0;
+  background: rgba(8, 22, 31, 0.62);
+  color: #f2fbfc;
   cursor: pointer;
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
@@ -1994,7 +1994,7 @@ button {
   z-index: 3;
   padding: 5px 8px;
   border-radius: 7px;
-  background: rgba(20, 16, 12, 0.46);
+  background: rgba(8, 22, 31, 0.46);
   color: rgba(255, 255, 255, 0.86);
   font-size: 8.5px;
   font-weight: 600;
@@ -2021,7 +2021,7 @@ button {
 
 .modal-topline .rating-badge {
   position: static;
-  background: rgba(42, 33, 26, 0.065);
+  background: rgba(14, 36, 48, 0.065);
   box-shadow: none;
 }
 
@@ -2036,7 +2036,7 @@ button {
 
 .modal-persian {
   margin: 0 0 18px;
-  color: #97897c;
+  color: #87a0ab;
   font-family: Tahoma, "Segoe UI", sans-serif;
   font-size: 13.5px;
   text-align: left;
@@ -2044,7 +2044,7 @@ button {
 
 .modal-desc {
   margin: 0 0 18px;
-  color: #51473e;
+  color: #3c5764;
   font-size: 14.5px;
   line-height: 1.75;
 }
@@ -2059,7 +2059,7 @@ button {
 .modal-tags span {
   padding: 6px 10px;
   border-radius: 999px;
-  background: rgba(194, 85, 47, 0.09);
+  background: rgba(10, 132, 145, 0.09);
   color: var(--terracotta-deep);
   font-size: 10.5px;
   font-weight: 600;
@@ -2161,7 +2161,7 @@ button {
   grid-template-columns: 1.4fr 0.65fr 1fr;
   gap: clamp(28px, 5vw, 64px);
   padding-bottom: 40px;
-  border-bottom: 1px solid rgba(255, 250, 242, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .brand-light {
@@ -2169,13 +2169,13 @@ button {
 }
 
 .brand-light .brand-text span {
-  color: rgba(244, 239, 230, 0.52);
+  color: rgba(238, 244, 246, 0.52);
 }
 
 .footer-brand p {
   max-width: 380px;
   margin: 18px 0 0;
-  color: rgba(244, 239, 230, 0.64);
+  color: rgba(238, 244, 246, 0.64);
   font-size: 13px;
   line-height: 1.75;
 }
@@ -2197,7 +2197,7 @@ button {
 }
 
 .footer-links a {
-  color: rgba(244, 239, 230, 0.8);
+  color: rgba(238, 244, 246, 0.8);
   font-size: 13px;
   text-decoration: none;
   transition: color 0.2s ease;
@@ -2210,7 +2210,7 @@ button {
 .footer-col p {
   max-width: 360px;
   margin: 0;
-  color: rgba(244, 239, 230, 0.58);
+  color: rgba(238, 244, 246, 0.58);
   font-size: 12px;
   line-height: 1.75;
 }
@@ -2222,7 +2222,7 @@ button {
   flex-wrap: wrap;
   gap: 8px 18px;
   padding-top: 18px;
-  color: rgba(244, 239, 230, 0.42);
+  color: rgba(238, 244, 246, 0.42);
   font-size: 10.5px;
 }
 
@@ -2346,11 +2346,11 @@ button {
     min-width: 218px;
     max-width: 260px;
     border: 1px solid var(--line);
-    background: rgba(255, 250, 242, 0.7);
+    background: rgba(255, 255, 255, 0.7);
   }
 
   .map-item.is-active {
-    border-color: rgba(194, 85, 47, 0.4);
+    border-color: rgba(10, 132, 145, 0.4);
   }
 
   .map-wrap {
